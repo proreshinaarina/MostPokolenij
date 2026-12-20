@@ -28,18 +28,25 @@
 ## Интерфейс прототипа
 
 ### 1. Прототип
-![Сценарий участников](<img width="588" height="590" alt="{8CB0E01D-45B7-4804-A673-A038EEFA4ADB}" src="https://github.com/user-attachments/assets/4f320426-a6b2-4731-953f-6eaf249993a1" />)
+![Сценарий участников](1.png)
 
 ### 2. Калькулятор накоплений
-![Калькулятор накоплений](<img width="429" height="593" alt="{A21A154B-D146-4AF6-ADF7-064ADADD7906}" src="https://github.com/user-attachments/assets/dde67040-7cfa-4f71-80d7-46d13c96a106" />)
+![Калькулятор накоплений](2.png)
 
 ---
-
 
 ## Как запустить
 
 * **Онлайн:** откройте [интерактивный прототип](https://proreshinaarina.github.io/MostPokolenij/) прямо в браузере.
 * **Локально:** скачайте репозиторий и откройте файл `index.html` в любом современном браузере.
+
+---
+
+## Технологический стек
+
+* **Frontend:** HTML5, CSS3, Vanilla JavaScript (ES6+)
+* **Хостинг и CI/CD:** GitHub Pages
+* **Архитектура:** Single-Page Prototype (автономное клиентское приложение без внешних зависимостей)
 
 ---
 
